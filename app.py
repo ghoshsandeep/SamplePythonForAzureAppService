@@ -6,5 +6,5 @@ app = FastAPI()
 def hello():
     return {
         "message": "Hello World from FastAPI!",
-        "developer": "Sandeep Ghosh"
+        "developer": "Sandeep Ghosh Technical Project Manager"
     }
